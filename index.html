@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANAS360 — Cross-Border Data Transfer Consent UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#1a1a2e',
+                navy: '#16213e',
+                purple: '#7c3aed',
+                blue: '#00d4ff',
+                green: '#4CAF50',
+                gold: '#ffc107',
+                accent: '#0ea5e9'
+              }
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              kannada: ['Noto Sans Kannada', 'sans-serif'],
+              hindi: ['Noto Sans Devanagari', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+</head>
+<body class="bg-brand-dark text-white font-sans overflow-x-hidden">
+    <div id="root"></div>
+</body>
+</html>
